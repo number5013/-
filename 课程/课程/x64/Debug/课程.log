@@ -1,0 +1,5 @@
+﻿  源.cpp
+C:\Users\Number\source\repos\课程\源.cpp(137,24): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+C:\Users\Number\source\repos\课程\源.cpp(138,39): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\Number\source\repos\课程\源.cpp(140,24): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+  课程.vcxproj -> C:\Users\Number\source\repos\课程\x64\Debug\课程.exe
